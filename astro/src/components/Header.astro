@@ -1,0 +1,45 @@
+---
+import HeaderLink from './HeaderLink.astro';
+import FigletName from './FigletName.astro';
+---
+
+<header>
+	<FigletName />
+	<div class="headline">Aspiring DevOps Engineer</div>
+	<hr>
+	<nav>
+		<div class="internal-links">
+			<HeaderLink href="/">Home</HeaderLink>
+			<HeaderLink href="/portfolio">Portfolio</HeaderLink>
+			<HeaderLink href="/about">About</HeaderLink>
+		</div>
+	</nav>
+</header>
+<style>
+	header {
+		  margin-bottom: clamp(1.5rem, 4vw, 3rem);
+
+	}
+
+	marquee {
+		background-color: black;
+		padding: 1rem;
+		color: greenyellow;
+		max-width: 100%;
+	}
+
+	.internal-links {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+	}
+
+	.headline {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		padding: 1rem;
+		font-weight: 600;
+		font-size: 1.5rem;
+	}
+</style>

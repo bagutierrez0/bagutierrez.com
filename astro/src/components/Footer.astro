@@ -1,0 +1,50 @@
+---
+import { SITE_AUTHOR, LINKEDIN_URL, GITHUB_URL, RESUME_URL } from '../consts';
+const today = new Date();
+---
+
+<footer>
+	<p>
+		&copy; {today.getFullYear()} {SITE_AUTHOR}
+	</p>
+	<ul class="footer-links">
+		<li>
+			<a href={LINKEDIN_URL} target="_blank">LinkedIn</a>
+		</li>
+		<li>*</li>
+		<li>
+			<a href={GITHUB_URL} target="_blank">GitHub</a>	
+		</li>
+		<li>*</li>
+		<li>
+			<a class="resume-link" href={RESUME_URL} target="_blank">Resume</a>
+		</li>
+	</ul>
+</footer>
+<style>
+	footer {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		border-top: #000 solid 1px;
+		background-color: lightyellow;
+		padding: 1rem;
+	}
+
+	.footer-links {
+		padding-left: 0;
+		list-style-type: none;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+	li {
+		margin: 0 1rem;
+	}
+
+	p {
+		margin: 0 1rem;
+	}
+</style>

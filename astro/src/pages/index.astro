@@ -1,0 +1,21 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import PageLayout from '../layouts/PageLayout.astro';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+	</head>
+	<body>
+		<PageLayout>
+			<section class="introduction">
+
+			<p>Building and documenting real projects with code, writeups, videos, and demos.</p>
+			<a class="cta" href="/portfolio">See my work →</a>
+		</section>
+		</PageLayout>
+	</body>
+</html>

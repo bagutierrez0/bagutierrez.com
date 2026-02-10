@@ -1,0 +1,29 @@
+---
+import PageLayout from "../layouts/PageLayout.astro";
+import BaseHead from "../components/BaseHead.astro";
+import { SITE_TITLE, SITE_DESCRIPTION } from "../consts";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+  </head>
+  <body>
+    <PageLayout>
+      <pre>
+ ____   ____
+| __ ) / ___|
+|  _ \| |  _
+| |_) | |_| |
+|____/ \____|
+</pre>  
+    </PageLayout>
+  </body>
+</html>
+<style>
+  pre {
+    margin: 0  auto;
+    display: block;
+  }
+</style>
